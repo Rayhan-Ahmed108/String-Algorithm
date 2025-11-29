@@ -1,0 +1,1 @@
+{"name":"Local: kmp","url":"/Users/rayhanahmedjeyam/string_algo/kmp.cpp","tests":[{"id":1754999105551,"input":"aabaab\naab","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/Users/rayhanahmedjeyam/string_algo/kmp.cpp","group":"local","local":true}

@@ -1,0 +1,1 @@
+{"name":"Local: suffix_array","url":"/Users/rayhanahmedjeyam/string_algo/suffix_array.cpp","tests":[{"id":1755682369131,"input":"banana","output":"YES\nNO\nYES"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/Users/rayhanahmedjeyam/string_algo/suffix_array.cpp","group":"local","local":true}
